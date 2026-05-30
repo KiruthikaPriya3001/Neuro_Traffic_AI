@@ -1,0 +1,11 @@
+﻿
+> vite-react-typescript-starter@0.0.0 typecheck
+> tsc --noEmit -p tsconfig.app.json
+
+src/components/ErrorBoundary.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+src/components/ImageUpload.tsx(28,42): error TS6133: 'isProcessing' is declared but its value is never read.
+src/components/Traffic3DView.tsx(791,11): error TS18048: 'ambulanceGroup' is possibly 'undefined'.
+src/components/Traffic3DView.tsx(803,11): error TS18048: 'ambulanceGroup' is possibly 'undefined'.
+src/components/Traffic3DView.tsx(901,9): error TS18047: 'sceneRef.current' is possibly 'null'.
+src/services/api.ts(30,7): error TS7053: Element implicitly has an 'any' type because expression of type '"Authorization"' can't be used to index type 'HeadersInit'.
+  Property 'Authorization' does not exist on type 'HeadersInit'.
